@@ -22,6 +22,7 @@ tabell.loc[tabell["P/E"] <= 0, "P/E"] = float("nan")
 siffror = tabell.select_dtypes("number")
 median = siffror.median()
 
+
 # Rangordning per nyckeltal. Observera att det inte finns något sammanvägt
 # "bäst" här, se kommentaren nedan.
 hogt_forst = ["Tillväxt senaste år", "CAGR", "EBITDA-marginal", "ROE"]
