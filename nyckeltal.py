@@ -79,6 +79,7 @@ def nyckeltal(ticker):
 
     return {
         "Ticker": ticker,
+        "Senaste räkenskapsår": str(omsattning.index[-1].date()) if len(omsattning) else "saknas",
         "Tillväxt senaste år": senaste(tillvaxt(omsattning)),
         "CAGR": cagr(omsattning),
         "EBITDA-marginal": senaste(ebitda_marginal(ebitda, omsattning)),
@@ -97,8 +98,8 @@ if __name__ == "__main__":
     procent = ("Tillväxt", "CAGR", "EBITDA-marginal", "ROE")
 
     for namn, varde in resultat.items():
-        if namn == "Ticker":
-            print(f"=== {varde} ===")
+        if isinstance(varde, str):
+            print(f"{namn}: {varde}")
         elif namn.startswith(procent):
             print(f"{namn:<36}{varde:>8.1%}")
         else:
