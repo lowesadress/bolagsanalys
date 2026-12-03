@@ -6,11 +6,11 @@ DATUM = pd.Timestamp("2025-12-31")
 
 # Fyll i från årsredovisningen, i MSEK. Lämna None för det du inte kontrollerat än.
 arsredovisning = {
-    "Total Revenue": None,        # Nettoomsättning
-    "EBITDA": None,               # Om det inte redovisas: rörelseresultat + alla av- och nedskrivningar
-    "Net Income": None,           # Resultat hänförligt till moderbolagets aktieägare
-    "Stockholders Equity": None,  # Eget kapital hänförligt till moderbolagets aktieägare
-    "Total Debt": None,           # Räntebärande skulder inkl. leasingskulder
+    "Total Revenue": 28251,        # Nettoomsättning
+    "EBITDA": 7089,               # Om det inte redovisas: rörelseresultat + alla av- och nedskrivningar
+    "Net Income": 3669,           # Resultat hänförligt till moderbolagets aktieägare
+    "Stockholders Equity": 19137,  # Eget kapital hänförligt till moderbolagets aktieägare
+    "Total Debt": 10999,           # Räntebärande skulder inkl. leasingskulder
 }
 
 t = yf.Ticker(TICKER)
